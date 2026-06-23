@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>FinBot</title>
+    <link rel="stylesheet" href="/static/style.css" />
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>FINBOT</h1>
+             <p class="subtitle">your personal financial assistant.</p>
+             <p class="byline">made with love by archismita</p>
+        </header>
+
+        <div class="upload-section" id="upload-section">
+            <input type="file" id="file-input" accept=".pdf,.txt" hidden>
+            <div class="upload-box" id="upload-box">
+                <p>Click to upload a PDF or TXT file</p>
+                <p class="upload-sub">Annual reports, balance sheets, financial statements</p>
+            </div>
+            <div class="upload-status" id="upload-status"></div>
+        </div>
+
+        <div class="quick-actions" id="quick-actions" style="display:none">
+            <button onclick="askQuick('Summarize the key financial highlights')">Key Highlights</button>
+            <button onclick="askQuick('What is the total revenue?')">Total revenue</button>
+            <button onclick="askQuick('What are the main risks mentioned?')">Key risks</button>
+            <button onclick="askQuick('What is the net profit or loss?')">Net profit/loss</button>
+            <button onclick="askQuick('Give me an executive summary')">Executive summary</button>
+        </div>
+
+        <div class="chat-window" id="chat-window">
+            <div class="message-bot">
+                Hi! Upload a financial document above to get started. I can answer questions, summarize key figures, and extract insights from it.
+             </div>
+        </div>
+
+        <div class="input-row">
+            <textarea id="user-input" placeholder="Ask a question about your document..." disable></textarea>
+            <button id="send-btn" onclick="sendMessage()" disabled>Send</button>
+        </div>
+
+    </div>
+
+    <script src="/static/script.js"></script>
+
+
+
+</body>
+
+</html>
